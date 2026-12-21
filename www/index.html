@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vigília 13</title>
+<link rel="stylesheet" href="style.css">
+
+<div id="menu">
+  <h1>Vigília 13</h1>
+  <p>Segurem as portas até o amanhecer.</p>
+  <button id="solo">Jogar sozinho</button>
+  <button id="criar">Criar sala duo</button>
+  <input id="codigo" inputmode="numeric" maxlength="5" placeholder="Código da sala">
+  <button id="entrar">Entrar na sala</button>
+  <p id="aviso"></p>
+</div>
+
+<div id="jogo" hidden>
+  <p id="info"></p>
+  <meter id="vida" min="0" max="1"></meter>
+  <div id="corredor"><div id="fantasma">👻</div></div>
+  <div id="portas"></div>
+  <p id="moedas"></p>
+  <button data-a="vela">🕯️ Vela (+1 moeda)</button>
+  <div class="grade">
+    <button data-a="porta"></button>
+    <button data-a="lampada"></button>
+    <button data-a="sino"></button>
+    <button data-a="ajudar"></button>
+  </div>
+  <button onclick="location.reload()">Voltar ao menu</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="jogo.js"></script>
+</html>
