@@ -1,0 +1,15 @@
+:root{color-scheme:dark}
+body{margin:0 auto;max-width:440px;padding:12px;background:#161a33;color:#e8e6ff;font:16px system-ui,sans-serif;text-align:center;user-select:none}
+h1{font:700 52px Georgia,serif;color:#ffc857}
+button,input{font:inherit;width:100%;box-sizing:border-box;padding:12px;margin:4px 0;border:0;border-radius:10px}
+button{background:#ffc857;color:#161a33;font-weight:700;touch-action:manipulation}
+button:disabled{opacity:.35}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+meter{width:90%}
+#corredor{position:relative;height:200px;background:#0f1226;border-radius:12px;overflow:hidden}
+#fantasma{position:absolute;font-size:52px;transform:translateX(-50%);transition:top 1s linear,left .4s}
+#portas{display:flex;gap:10px;margin-top:6px}
+#portas div{flex:1;border:3px solid #4a4f80;border-radius:50px 50px 4px 4px;padding:14px 4px}
+#portas .alvo{border-color:#ff6b6b}
+#portas .bate{animation:bate .3s 3}
+@keyframes bate{50%{transform:translateX(6px);background:#5a2436}}
